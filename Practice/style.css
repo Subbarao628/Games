@@ -1,0 +1,9 @@
+.imagesize{
+    height: 55vh;
+    width: 45vw;
+}
+.text{
+    font-size: 28px;
+    font-family: "Roboto";
+    font-weight: bold;
+}
